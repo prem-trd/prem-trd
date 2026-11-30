@@ -15,7 +15,7 @@ Full-stack and mobile developer working in **Node.js, TypeScript, React and Reac
 | [**File Converter**](https://github.com/prem-trd/file-converter) | 25 PDF and image tools: merge, split, sign, compress, convert, edit. | React · Vite · pdf-lib · Konva · Firebase |
 
 #### 💼 Client work
-Association platform · Company website · E-commerce store · Banking app
+Association platform · Company website · E-commerce store · Bakery website
 
 #### 🔌 Integrations
 Payment gateways · SMS · SSO · Google Maps · Wi-Fi device communication · BLE · USB
