@@ -1,6 +1,6 @@
 ### Hi, I'm Premchand 👋
 
-Full-stack developer working in **Node.js, TypeScript and React**. I build IoT platforms, business websites and, lately, **AI agents** that plan, call tools and ship real output.
+Full-stack and mobile developer working in **Node.js, TypeScript, React and React Native**. I build IoT apps that talk to hardware, business websites and, lately, **AI agents** that plan, call tools and ship real output.
 
 🌐 **Portfolio:** [prem-trd.github.io](https://prem-trd.github.io)
 
@@ -17,8 +17,11 @@ Full-stack developer working in **Node.js, TypeScript and React**. I build IoT p
 #### 💼 Client work
 Association platform · Company website · E-commerce store · Banking app
 
+#### 🔌 Integrations
+Payment gateways · SMS · SSO · Google Maps · Wi-Fi device communication · BLE · USB
+
 #### 🛠 Toolbox
-`TypeScript` `JavaScript` `Node.js` `Express` `NestJS` `React` `PostgreSQL` `Prisma` `Tailwind` `Ollama` `RAG` `FFmpeg` `Git`
+`TypeScript` `JavaScript` `Node.js` `Express` `NestJS` `React` `React Native` `PostgreSQL` `Prisma` `Tailwind` `Ollama` `RAG` `FFmpeg` `Git`
 
 #### 📫 Reach me
 [Portfolio](https://prem-trd.github.io) · [GitHub](https://github.com/prem-trd)
